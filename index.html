@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find The Haroof Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <p>❀ Shaheen School & Coaching Center ❀ 0313 868 2068</p>
+        </header>
+
+        <main class="main-content">
+            <div id="game-area">
+                <!-- Moving letters will be generated here -->
+            </div>
+
+            <div class="bottom-panel">
+                <div class="panel-box target-letter-box">
+                    <div id="target-letter-wrapper">
+                        <div id="target-letter"></div>
+                        <!-- Click Counter yahan dikhega -->
+                        <span id="click-counter">(0/5)</span>
+                    </div>
+                </div>
+                <div class="panel-box score-box">
+                    <p>صحیح حرف کو 5 بار کلک کریں۔</p>
+                    <p class="score-text">اسکور: <span id="score">0</span></p>
+                </div>
+            </div>
+
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+
+            <div class="controls">
+                <button id="stop-btn" class="btn stop-btn">روکیں</button>
+                <button id="restart-btn" class="btn restart-btn">دوبارہ شروع کریں</button>
+            </div>
+        </main>
+        
+        <div id="win-screen" style="display: none;">
+            <h2>مبارک ہو!</h2>
+            <p>آپ نے گیم مکمل کر لی ہے۔</p>
+            <p class="final-score-win">آپ کا کل اسکور: <span id="final-score">0</span></p>
+            <button id="play-again-btn" class="btn restart-btn">دوبارہ کھیلیں</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
